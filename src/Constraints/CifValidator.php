@@ -19,7 +19,7 @@ class CifValidator extends ConstraintValidator
     /**
      * {@inheritDoc}
      */
-    public function validate($value, Constraint $constraint)
+    public function validate(mixed $value, Constraint $constraint): void
     {
         if (!$constraint instanceof Cif) {
             throw new UnexpectedTypeException($constraint, Cif::class);
